@@ -1,6 +1,8 @@
 # Electrostatic Field Simulation (CUDA + OpenGL)
 ### [Runs on Linux and Windows]
 
+https://github.com/user-attachments/assets/6f7c1d67-0883-47bc-93d7-a2077b123fb2
+
 A real-time 2D simulation of electrostatic interactions between electrons, protons, and four stationary field sources. Developed from scratch, the simulation computes interactions in parallel on the GPU using CUDA and visualizes them with OpenGL.
 
 ## Controls

@@ -7,10 +7,8 @@ endif()
 
 set(CMAKE_CUDA_STANDARD 20)
 
-# Portable GPU architectures (Turing, Ampere, Ada + PTX for newer GPUs like Blackwell)
 set(CMAKE_CUDA_ARCHITECTURES "75;86;89")
 
-# Optional: embed MSVC runtime on Windows so users don't need VC++ Redistributable
 if(MSVC)
     set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 endif()
